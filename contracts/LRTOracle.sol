@@ -98,3 +98,4 @@ describe('MyOFT Test', function () {
         expect(finalBalanceA.eq(initialAmount.sub(tokensToSend))).to.be.true
         expect(finalBalanceB.eq(tokensToSend)).to.be.true
     })
+})

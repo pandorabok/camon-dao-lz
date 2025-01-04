@@ -96,3 +96,5 @@ describe('MyOFT Test', function () {
 
         // Asserting that the final balances are as expected after the send operation
         expect(finalBalanceA.eq(initialAmount.sub(tokensToSend))).to.be.true
+        expect(finalBalanceB.eq(tokensToSend)).to.be.true
+    })

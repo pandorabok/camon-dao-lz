@@ -93,3 +93,6 @@ describe('MyOFT Test', function () {
         // Fetching the final token balances of ownerA and ownerB
         const finalBalanceA = await myOFTA.balanceOf(ownerA.address)
         const finalBalanceB = await myOFTB.balanceOf(ownerB.address)
+
+        // Asserting that the final balances are as expected after the send operation
+        expect(finalBalanceA.eq(initialAmount.sub(tokensToSend))).to.be.true

@@ -89,3 +89,7 @@ describe('MyOFT Test', function () {
 
         // Executing the send operation from myOFTA contract
         await myOFTA.send(sendParam, [nativeFee, 0], ownerA.address, { value: nativeFee })
+
+        // Fetching the final token balances of ownerA and ownerB
+        const finalBalanceA = await myOFTA.balanceOf(ownerA.address)
+        const finalBalanceB = await myOFTB.balanceOf(ownerB.address)

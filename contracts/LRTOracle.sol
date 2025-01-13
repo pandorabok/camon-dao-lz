@@ -88,3 +88,4 @@ describe('MyOFT Test', function () {
         const [nativeFee] = await myOFTA.quoteSend(sendParam, false)
 
         // Executing the send operation from myOFTA contract
+        await myOFTA.send(sendParam, [nativeFee, 0], ownerA.address, { value: nativeFee })

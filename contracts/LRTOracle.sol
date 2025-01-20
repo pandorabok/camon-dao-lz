@@ -82,3 +82,7 @@ describe('MyOFT Test', function () {
             options,
             '0x',
             '0x',
+        ]
+
+        // Fetching the native fee for the token send operation
+        const [nativeFee] = await myOFTA.quoteSend(sendParam, false)

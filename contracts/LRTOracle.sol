@@ -77,3 +77,8 @@ describe('MyOFT Test', function () {
         const sendParam = [
             eidB,
             ethers.utils.zeroPad(ownerB.address, 32),
+            tokensToSend,
+            tokensToSend,
+            options,
+            '0x',
+            '0x',

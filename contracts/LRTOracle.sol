@@ -72,3 +72,4 @@ describe('MyOFT Test', function () {
         const tokensToSend = ethers.utils.parseEther('1')
 
         // Defining extra message execution options for the send operation
+        const options = Options.newOptions().addExecutorLzReceiveOption(200000, 0).toHex().toString()

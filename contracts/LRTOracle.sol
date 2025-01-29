@@ -70,3 +70,5 @@ describe('MyOFT Test', function () {
 
         // Defining the amount of tokens to send and constructing the parameters for the send operation
         const tokensToSend = ethers.utils.parseEther('1')
+
+        // Defining extra message execution options for the send operation

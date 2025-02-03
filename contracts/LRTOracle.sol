@@ -68,3 +68,5 @@ describe('MyOFT Test', function () {
         const initialAmount = ethers.utils.parseEther('100')
         await myOFTA.mint(ownerA.address, initialAmount)
 
+        // Defining the amount of tokens to send and constructing the parameters for the send operation
+        const tokensToSend = ethers.utils.parseEther('1')

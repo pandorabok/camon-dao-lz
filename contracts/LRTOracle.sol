@@ -60,3 +60,7 @@ describe('MyOFT Test', function () {
         // Setting each MyOFT instance as a peer of the other in the mock LZEndpoint
         await myOFTA.connect(ownerA).setPeer(eidB, ethers.utils.zeroPad(myOFTB.address, 32))
         await myOFTB.connect(ownerB).setPeer(eidA, ethers.utils.zeroPad(myOFTA.address, 32))
+    })
+
+    // A test case to verify token transfer functionality
+    it('should send a token from A address to B address via each OFT', async function () {

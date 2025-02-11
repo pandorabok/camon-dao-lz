@@ -57,3 +57,6 @@ describe('MyOFT Test', function () {
         await mockEndpointA.setDestLzEndpoint(myOFTB.address, mockEndpointB.address)
         await mockEndpointB.setDestLzEndpoint(myOFTA.address, mockEndpointA.address)
 
+        // Setting each MyOFT instance as a peer of the other in the mock LZEndpoint
+        await myOFTA.connect(ownerA).setPeer(eidB, ethers.utils.zeroPad(myOFTB.address, 32))
+        await myOFTB.connect(ownerB).setPeer(eidA, ethers.utils.zeroPad(myOFTA.address, 32))

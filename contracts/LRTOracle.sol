@@ -55,3 +55,5 @@ describe('MyOFT Test', function () {
 
         // Setting destination endpoints in the LZEndpoint mock for each MyOFT instance
         await mockEndpointA.setDestLzEndpoint(myOFTB.address, mockEndpointB.address)
+        await mockEndpointB.setDestLzEndpoint(myOFTA.address, mockEndpointA.address)
+

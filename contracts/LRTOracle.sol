@@ -53,3 +53,5 @@ describe('MyOFT Test', function () {
         myOFTA = await MyOFT.deploy('aOFT', 'aOFT', mockEndpointA.address, ownerA.address)
         myOFTB = await MyOFT.deploy('bOFT', 'bOFT', mockEndpointB.address, ownerB.address)
 
+        // Setting destination endpoints in the LZEndpoint mock for each MyOFT instance
+        await mockEndpointA.setDestLzEndpoint(myOFTB.address, mockEndpointB.address)

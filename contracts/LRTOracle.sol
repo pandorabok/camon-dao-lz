@@ -49,3 +49,7 @@ describe('MyOFT Test', function () {
         mockEndpointA = await EndpointV2Mock.deploy(eidA)
         mockEndpointB = await EndpointV2Mock.deploy(eidB)
 
+        // Deploying two instances of MyOFT contract with different identifiers and linking them to the mock LZEndpoint
+        myOFTA = await MyOFT.deploy('aOFT', 'aOFT', mockEndpointA.address, ownerA.address)
+        myOFTB = await MyOFT.deploy('bOFT', 'bOFT', mockEndpointB.address, ownerB.address)
+

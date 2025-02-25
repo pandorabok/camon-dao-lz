@@ -47,3 +47,5 @@ describe('MyOFT Test', function () {
     beforeEach(async function () {
         // Deploying a mock LZEndpoint with the given Endpoint ID
         mockEndpointA = await EndpointV2Mock.deploy(eidA)
+        mockEndpointB = await EndpointV2Mock.deploy(eidB)
+

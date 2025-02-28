@@ -45,3 +45,5 @@ describe('MyOFT Test', function () {
 
     // beforeEach hook for setup that runs before each test in the block
     beforeEach(async function () {
+        // Deploying a mock LZEndpoint with the given Endpoint ID
+        mockEndpointA = await EndpointV2Mock.deploy(eidA)

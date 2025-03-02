@@ -41,3 +41,7 @@ describe('MyOFT Test', function () {
         // See https://github.com/NomicFoundation/hardhat/issues/1040
         const EndpointV2MockArtifact = await deployments.getArtifact('EndpointV2Mock')
         EndpointV2Mock = new ContractFactory(EndpointV2MockArtifact.abi, EndpointV2MockArtifact.bytecode, endpointOwner)
+    })
+
+    // beforeEach hook for setup that runs before each test in the block
+    beforeEach(async function () {

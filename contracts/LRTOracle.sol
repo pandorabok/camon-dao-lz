@@ -36,3 +36,8 @@ describe('MyOFT Test', function () {
         // and its artifacts are connected as external artifacts to this project
         //
         // Unfortunately, hardhat itself does not yet provide a way of connecting external artifacts
+        // so we rely on hardhat-deploy to create a ContractFactory for EndpointV2Mock
+        //
+        // See https://github.com/NomicFoundation/hardhat/issues/1040
+        const EndpointV2MockArtifact = await deployments.getArtifact('EndpointV2Mock')
+        EndpointV2Mock = new ContractFactory(EndpointV2MockArtifact.abi, EndpointV2MockArtifact.bytecode, endpointOwner)

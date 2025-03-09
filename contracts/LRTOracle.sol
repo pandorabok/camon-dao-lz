@@ -31,3 +31,8 @@ describe('MyOFT Test', function () {
         ownerA = signers.at(0)!
         ownerB = signers.at(1)!
         endpointOwner = signers.at(2)!
+
+        // The EndpointV2Mock contract comes from @layerzerolabs/test-devtools-evm-hardhat package
+        // and its artifacts are connected as external artifacts to this project
+        //
+        // Unfortunately, hardhat itself does not yet provide a way of connecting external artifacts

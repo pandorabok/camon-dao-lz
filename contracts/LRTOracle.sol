@@ -27,3 +27,7 @@ describe('MyOFT Test', function () {
 
         // Fetching the first three signers (accounts) from Hardhat's local Ethereum network
         const signers = await ethers.getSigners()
+
+        ownerA = signers.at(0)!
+        ownerB = signers.at(1)!
+        endpointOwner = signers.at(2)!

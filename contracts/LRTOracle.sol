@@ -26,3 +26,4 @@ describe('MyOFT Test', function () {
         MyOFT = await ethers.getContractFactory('OFTMock')
 
         // Fetching the first three signers (accounts) from Hardhat's local Ethereum network
+        const signers = await ethers.getSigners()

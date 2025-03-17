@@ -24,3 +24,5 @@ describe('MyOFT Test', function () {
     before(async function () {
         // Contract factory for our tested contract
         MyOFT = await ethers.getContractFactory('OFTMock')
+
+        // Fetching the first three signers (accounts) from Hardhat's local Ethereum network

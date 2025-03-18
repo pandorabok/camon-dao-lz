@@ -20,3 +20,7 @@ describe('MyOFT Test', function () {
     let mockEndpointA: Contract
     let mockEndpointB: Contract
 
+    // Before hook for setup that runs once before all tests in the block
+    before(async function () {
+        // Contract factory for our tested contract
+        MyOFT = await ethers.getContractFactory('OFTMock')

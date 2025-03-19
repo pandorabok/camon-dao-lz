@@ -19,3 +19,4 @@ describe('MyOFT Test', function () {
     let myOFTB: Contract
     let mockEndpointA: Contract
     let mockEndpointB: Contract
+

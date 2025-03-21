@@ -15,3 +15,7 @@ describe('MyOFT Test', function () {
     let ownerA: SignerWithAddress
     let ownerB: SignerWithAddress
     let endpointOwner: SignerWithAddress
+    let myOFTA: Contract
+    let myOFTB: Contract
+    let mockEndpointA: Contract
+    let mockEndpointB: Contract

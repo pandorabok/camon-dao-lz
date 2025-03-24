@@ -12,3 +12,6 @@ describe('MyOFT Test', function () {
     // Declaration of variables to be used in the test suite
     let MyOFT: ContractFactory
     let EndpointV2Mock: ContractFactory
+    let ownerA: SignerWithAddress
+    let ownerB: SignerWithAddress
+    let endpointOwner: SignerWithAddress
